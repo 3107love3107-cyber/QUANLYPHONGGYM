@@ -1,0 +1,14 @@
+<Project>
+  <!--
+    Máy Windows 10 chưa cập nhật bản vá CET: dùng bản Roslyn đã vá trong .toolchain/roslyn
+    (tạo bởi scripts/patch_cet.py). Trên máy đã cập nhật, có thể xóa thư mục .toolchain.
+  -->
+  <PropertyGroup Condition="Exists('$(MSBuildThisFileDirectory).toolchain\roslyn\csc.exe')">
+    <CscToolPath>$(MSBuildThisFileDirectory).toolchain\roslyn</CscToolPath>
+    <CscToolExe>csc.exe</CscToolExe>
+    <UseSharedCompilation>false</UseSharedCompilation>
+  </PropertyGroup>
+  <PropertyGroup>
+    <CETCompat>false</CETCompat>
+  </PropertyGroup>
+</Project>

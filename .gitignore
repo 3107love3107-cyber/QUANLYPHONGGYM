@@ -1,0 +1,18 @@
+# Build outputs
+**/bin/
+**/obj/
+
+# IDE
+.vs/
+*.user
+*.suo
+
+# Workaround cục bộ cho Windows 10 chưa có bản vá CET (xem README)
+.toolchain/
+
+# WorkBuddy - ghi chú phiên làm việc cục bộ
+.workbuddy-ai/
+
+# Tạm
+*.tmp
+.tmp_*
